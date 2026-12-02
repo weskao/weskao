@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://weskao.netlify.app/"><strong>Portfolio ↗</strong></a>
+  <a href="https://weskao-profile.vercel.app/"><strong>Portfolio ↗</strong></a>
   &nbsp;·&nbsp;
   <a href="#selected-projects">Selected projects</a>
   &nbsp;·&nbsp;
