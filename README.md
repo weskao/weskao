@@ -25,7 +25,6 @@ A selection of repositories with recent development activity, spanning AI toolin
 | Project | What it does |
 | --- | --- |
 | **[ai-accounts](https://github.com/weskao/ai-accounts)** | Dependency-free Python CLI for managing AI coding profiles, usage, automatic switching and notifications across providers. |
-| **[telegram-mcp](https://github.com/weskao/telegram-mcp)** | Enhanced fork of a Telegram MCP server with streamlined setup, persistent HTTP service, Keychain-first session storage and access controls. |
 | **[Agent plugins](https://github.com/weskao/weskao-agent-plugins)** | Claude Code plugins and mods for prompt navigation, workflow progress and developer experience. |
 
 ### Interactive web experiences
