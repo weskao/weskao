@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/profile-banner.webp" alt="Wes Kao — software engineering, Flutter and Dart, AI agents and MCP, Vue and TypeScript, and projects including Skyline Rush, Eclipse Survivors, Election Watch, ai-accounts and Agent Plugins." width="100%">
+</p>
+
 <h1 align="center">Wes Kao</h1>
 
 <p align="center">
