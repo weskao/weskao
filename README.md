@@ -34,15 +34,15 @@ A selection of repositories with recent development activity, spanning AI toolin
 ### Interactive web experiences
 
 <p align="center">
-  <a href="https://weskao.github.io/skyline-rush/"><img src="https://raw.githubusercontent.com/weskao/skyline-rush/main/artifacts/readme-tracks.jpeg" alt="Skyline Rush gameplay across different tracks" width="31%"></a>
-  <a href="https://eclipse-survivors.vercel.app/"><img src="https://raw.githubusercontent.com/weskao/eclipse-survivors/main/assets/screenshots/gameplay.webp" alt="Eclipse Survivors survival combat" width="31%"></a>
+  <a href="https://skyline-rush.vercel.app/"><img src="assets/skyline-rush-tracks.jpeg" alt="Skyline Rush gameplay across different tracks" width="31%"></a>
+  <a href="https://eclipse-survivors.vercel.app/"><img src="assets/eclipse-survivors-gameplay.webp" alt="Eclipse Survivors survival combat" width="31%"></a>
   <a href="https://weskao.github.io/taiwan-election-2026-dashboard/"><img src="https://raw.githubusercontent.com/weskao/taiwan-election-2026-dashboard/main/docs/screenshots/desktop.jpeg" alt="Election Watch interactive dashboard" width="31%"></a>
 </p>
 
 | Project | Experience | Links |
 | --- | --- | --- |
-| **Skyline Rush** | 3D arcade racing with drifting, flight, varied tracks and responsive controls. | [Play](https://weskao.github.io/skyline-rush/) · [Source](https://github.com/weskao/skyline-rush) |
-| **Eclipse Survivors** | Fantasy survival-action game with hero progression, skill evolutions and boss encounters. | [Play](https://eclipse-survivors.vercel.app/) · [Source](https://github.com/weskao/eclipse-survivors) |
+| **Skyline Rush** | 3D arcade racing with drifting, flight, varied tracks and responsive controls. | [iPhone site](https://skyline-rush.vercel.app/) |
+| **Eclipse Survivors** | Fantasy survival-action game with hero progression, skill evolutions and boss encounters. | [Play](https://eclipse-survivors.vercel.app/) |
 | **Election Watch (選舉觀測站)** | Unofficial bilingual election-data dashboard with interactive maps and charts. | [Explore](https://weskao.github.io/taiwan-election-2026-dashboard/) · [Source](https://github.com/weskao/taiwan-election-2026-dashboard) |
 
 [Browse recently updated repositories →](https://github.com/weskao?tab=repositories&sort=updated)
