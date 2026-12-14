@@ -41,7 +41,7 @@ A selection of repositories with recent development activity, spanning AI toolin
 
 | Project | Experience | Links |
 | --- | --- | --- |
-| **Project Hub** | Bilingual portfolio hub for browser games, a personal site, and interactive projects. | [Explore](https://weskao.github.io/project-hub/) · [Source](https://github.com/weskao/project-hub) |
+| **Project Hub** | Bilingual portfolio hub for browser games, a personal site, and interactive projects. | [Explore](https://project-hub-wes.vercel.app) · [Source](https://github.com/weskao/project-hub) |
 | **Skyline Rush** | 3D arcade racing with drifting, flight, varied tracks and responsive controls. | [Play](https://skyline-rush.netlify.app/) |
 | **Eclipse Survivors** | Fantasy survival-action game with hero progression, skill evolutions and boss encounters. | [Play](https://eclipse-survivors.vercel.app/) |
 | **Election Watch (選舉觀測站)** | Unofficial bilingual election-data dashboard with interactive maps and charts. | [Explore](https://weskao.github.io/taiwan-election-2026-dashboard/) · [Source](https://github.com/weskao/taiwan-election-2026-dashboard) |
